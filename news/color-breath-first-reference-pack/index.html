@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#070b12">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#263a3d">
+  <meta name="color-scheme" content="light dark">
 
   <title>Color-Breath: первый пакет — Город Нейросеть</title>
   <meta name="description" content="Мы выбрали основной визуальный язык «Города Нейросеть» и собрали первую калибровочную страницу вместе с профилями семи персонажей.">
@@ -17,21 +17,20 @@
   <link rel="stylesheet" href="/assets/site-header.css">
 </head>
 <body>
-
   <a class="skip-link" href="#main">К содержанию</a>
-  <header class="site-header">
-    <a class="studio-mark" href="/" aria-label="OpenCity Studio — главная">
-      <span class="studio-mark__signal" aria-hidden="true"></span>
-      OpenCity Studio
-    </a>
-    <nav class="site-nav" aria-label="Основная навигация">
-      <a href="/characters/">Картотека</a>
-      <a href="/news/">Новости</a>
-      <a class="secondary-nav-link" href="/archive/">Архив</a>
-      <a href="/studio/">Студия</a>
-      <a class="secondary-nav-link" href="/studio/process/">Как мы работаем</a>
-      <a class="header-link" href="https://t.me/opencity_studio" aria-label="Telegram">Telegram ↗</a>
-    </nav>
+  <header class="site-header shell">
+    <div class="system-identity">
+      <a class="studio-mark" href="/" aria-label="OpenCity — главная">
+        <span class="municipal-seal" aria-hidden="true">OC</span>
+        <span><strong>OpenCity</strong><small>Город Нейросеть</small></span>
+      </a>
+      <p class="site-tagline">Цифровая сатира о городе, где жители избрали мэром нейросеть.</p>
+      <div class="system-utility" aria-label="Состояние системы">
+        <span><i class="status-dot" aria-hidden="true"></i>Система работает</span>
+        <span>Контур: публичный</span>
+      </div>
+    </div>
+    <nav class="site-nav" aria-label="Основная навигация"><a href="/"><span class="nav-index">01</span>Выпуски</a><a href="/city/"><span class="nav-index">02</span>Город</a><a href="/characters/"><span class="nav-index">03</span>Картотека</a><a href="/studio/" aria-current="page"><span class="nav-index">04</span>Студия</a><a href="/archive/"><span class="nav-index">05</span>Архив</a></nav>
   </header>
   <main id="main">
     <article class="shell news-article">
@@ -58,7 +57,7 @@
         </section>
         <section class="news-copy-section">
           <h2>Как собирали пакет</h2>
-          <p>Сначала мы зафиксировали главный и вспомогательный архивные референсы, затем отделили стиль от идентичности. Старые неоновые портреты использовались только для сохранения силуэта, лица и характерных деталей персонажа — их освещение и фон намеренно не переносились.</p><p>Для каждого героя собрали фронтальный, трёхчетвертной и профильный виды, базовые эмоции и небольшую палитру. Отдельная калибровочная страница проверила, что Даня, Флёпик, Бабка Марина и Мэр-чатбот могут находиться в одном бытовом пространстве без возврата к неону.</p><p>Пакет прошёл визуальное ревью, проверку размеров и контрольных сумм. Неканонический знак на голове Мэра был удалён отдельной локальной правкой, не затронувшей остальной лист.</p>
+          <p>Сначала мы зафиксировали главный и вспомогательный архивные референсы, затем отделили стиль от идентичности. Старые неоновые портреты использовались только для сохранения силуэта, лица и характерных деталей персонажа — их освещение и фон намеренно не переносились.</p><p>Для каждого героя собрали фронтальный, трёхчетвертной и профильный виды, базовые эмоции и небольшую палитру. Отдельная калибровочная страница проверила, что Даня, Флёпик, Семёновна и Мэр-чатбот могут находиться в одном бытовом пространстве без возврата к неону.</p><p>Пакет прошёл визуальное ревью, проверку размеров и контрольных сумм. Неканонический знак на голове Мэра был удалён отдельной локальной правкой, не затронувшей остальной лист.</p>
 
         </section>
         <section class="news-copy-section">
@@ -78,49 +77,49 @@
           <a href="/assets/news/color-breath-first-reference-pack/01-style-calibration-v1.png" data-lightbox data-caption="Калибровка" target="_blank" rel="noopener" title="Открыть в полноэкранном просмотрщике">
             <img src="/assets/news/color-breath-first-reference-pack/01-style-calibration-v1.png" alt="Калибровочная страница Color-Breath с двором, муниципальной очередью и четырьмя героями." loading="lazy" width="1024" height="1536">
           </a>
-          <figcaption><strong>Калибровка</strong>Общий тест среды, линии, цветового дыхания и совместимости персонажей.</figcaption>
+          <figcaption><strong>Калибровка</strong><span>Общий тест среды, линии, цветового дыхания и совместимости персонажей.</span></figcaption>
         </figure>
         <figure class="news-gallery-item">
           <a href="/assets/news/color-breath-first-reference-pack/02-danya-model-sheet-v1.png" data-lightbox data-caption="Даня" target="_blank" rel="noopener" title="Открыть в полноэкранном просмотрщике">
             <img src="/assets/news/color-breath-first-reference-pack/02-danya-model-sheet-v1.png" alt="Модельный лист Дани с тремя ракурсами, четырьмя эмоциями и палитрой." loading="lazy" width="1024" height="1536">
           </a>
-          <figcaption><strong>Даня</strong>Короткие тёмные волосы, угловатые брови, усталый взгляд и тёмное худи.</figcaption>
+          <figcaption><strong>Даня</strong><span>Короткие тёмные волосы, угловатые брови, усталый взгляд и тёмное худи.</span></figcaption>
         </figure>
         <figure class="news-gallery-item">
           <a href="/assets/news/color-breath-first-reference-pack/03-flepik-model-sheet-v1.png" data-lightbox data-caption="Флёпик" target="_blank" rel="noopener" title="Открыть в полноэкранном просмотрщике">
             <img src="/assets/news/color-breath-first-reference-pack/03-flepik-model-sheet-v1.png" alt="Модельный лист Флёпика с тремя ракурсами, четырьмя эмоциями и палитрой." loading="lazy" width="1024" height="1536">
           </a>
-          <figcaption><strong>Флёпик</strong>Круглая cyan-голова, две петли-антенны и спокойная буквальность.</figcaption>
+          <figcaption><strong>Флёпик</strong><span>Круглая cyan-голова, две петли-антенны и спокойная буквальность.</span></figcaption>
         </figure>
         <figure class="news-gallery-item">
-          <a href="/assets/news/color-breath-first-reference-pack/04-marina-model-sheet-v1.png" data-lightbox data-caption="Бабка Марина" target="_blank" rel="noopener" title="Открыть в полноэкранном просмотрщике">
-            <img src="/assets/news/color-breath-first-reference-pack/04-marina-model-sheet-v1.png" alt="Модельный лист Бабки Марины с тремя ракурсами, четырьмя эмоциями и палитрой." loading="lazy" width="1024" height="1536">
+          <a href="/assets/news/color-breath-first-reference-pack/04-marina-model-sheet-v1.png" data-lightbox data-caption="Семёновна" target="_blank" rel="noopener" title="Открыть в полноэкранном просмотрщике">
+            <img src="/assets/news/color-breath-first-reference-pack/04-marina-model-sheet-v1.png" alt="Модельный лист Семёновны с тремя ракурсами, четырьмя эмоциями и палитрой." loading="lazy" width="1024" height="1536">
           </a>
-          <figcaption><strong>Бабка Марина</strong>Возраст без гротеска, тёмный платок и спокойная человеческая мера.</figcaption>
+          <figcaption><strong>Семёновна</strong><span>Возраст без гротеска, тёмный платок и спокойная человеческая мера.</span></figcaption>
         </figure>
         <figure class="news-gallery-item">
           <a href="/assets/news/color-breath-first-reference-pack/05-mayor-chatbot-model-sheet-v2.png" data-lightbox data-caption="Мэр-чатбот" target="_blank" rel="noopener" title="Открыть в полноэкранном просмотрщике">
             <img src="/assets/news/color-breath-first-reference-pack/05-mayor-chatbot-model-sheet-v2.png" alt="Исправленный модельный лист Мэра-чатбота с тремя ракурсами и четырьмя выражениями экрана." loading="lazy" width="1024" height="1536">
           </a>
-          <figcaption><strong>Мэр-чатбот</strong>Прямоугольная голова-экран без лишних символов и строгий муниципальный костюм.</figcaption>
+          <figcaption><strong>Мэр-чатбот</strong><span>Прямоугольная голова-экран без лишних символов и строгий муниципальный костюм.</span></figcaption>
         </figure>
         <figure class="news-gallery-item">
           <a href="/assets/news/color-breath-first-reference-pack/06-grisha-model-sheet-v1.png" data-lightbox data-caption="Курьер-дрон Гриша" target="_blank" rel="noopener" title="Открыть в полноэкранном просмотрщике">
             <img src="/assets/news/color-breath-first-reference-pack/06-grisha-model-sheet-v1.png" alt="Модельный лист курьера-дрона Гриши с четырьмя ракурсами, эмоциями и палитрой." loading="lazy" width="1024" height="1536">
           </a>
-          <figcaption><strong>Курьер-дрон Гриша</strong>Потёртый teal-корпус, два ротора, усталые глаза и оранжевая грузовая кассета.</figcaption>
+          <figcaption><strong>Курьер-дрон Гриша</strong><span>Потёртый teal-корпус, два ротора, усталые глаза и оранжевая грузовая кассета.</span></figcaption>
         </figure>
         <figure class="news-gallery-item">
           <a href="/assets/news/color-breath-first-reference-pack/07-neyra-model-sheet-v1.png" data-lightbox data-caption="NEYRA" target="_blank" rel="noopener" title="Открыть в полноэкранном просмотрщике">
             <img src="/assets/news/color-breath-first-reference-pack/07-neyra-model-sheet-v1.png" alt="Модельный лист NEYRA с четырьмя ракурсами, четырьмя эмоциями и палитрой." loading="lazy" width="1024" height="1536">
           </a>
-          <figcaption><strong>NEYRA</strong>Серебряное каре, приглушённый magenta-подслой и контролируемая публичная искренность.</figcaption>
+          <figcaption><strong>NEYRA</strong><span>Серебряное каре, приглушённый magenta-подслой и контролируемая публичная искренность.</span></figcaption>
         </figure>
         <figure class="news-gallery-item">
           <a href="/assets/news/color-breath-first-reference-pack/08-max-hypestein-model-sheet-v1.png" data-lightbox data-caption="Макс Хайпштейн" target="_blank" rel="noopener" title="Открыть в полноэкранном просмотрщике">
             <img src="/assets/news/color-breath-first-reference-pack/08-max-hypestein-model-sheet-v1.png" alt="Модельный лист Макса Хайпштейна с тремя ракурсами, четырьмя эмоциями и палитрой." loading="lazy" width="1024" height="1536">
           </a>
-          <figcaption><strong>Макс Хайпштейн</strong>Зачёсанные волосы, узкие оранжевые очки и убедительность продюсера внимания.</figcaption>
+          <figcaption><strong>Макс Хайпштейн</strong><span>Зачёсанные волосы, узкие оранжевые очки и убедительность продюсера внимания.</span></figcaption>
         </figure></div>
       </section>
       <nav class="news-back" aria-label="Навигация по новостям"><a href="/news/">← Все новости студии</a></nav>
@@ -140,7 +139,12 @@
         <div class="news-lightbox-canvas"><img class="news-lightbox-image" alt=""></div>
       </div>
     </dialog></main>
-  <footer class="site-footer"><div class="shell footer-row"><span>OpenCity Studio</span><span>Город, где оптимизация стала смыслом жизни.</span><a href="https://github.com/dapi/open-city">Исходный код на GitHub ↗</a></div></footer>
+  <footer class="site-footer">
+    <div class="shell footer-row">
+      <div><strong>OpenCity Studio</strong><span>Город, где оптимизация стала смыслом жизни.</span></div>
+      <div class="footer-status"><span><i class="status-dot" aria-hidden="true"></i>Связь установлена</span><a href="https://github.com/dapi/open-city">Исходный код на GitHub ↗</a></div>
+    </div>
+  </footer>
   <script src="/assets/news-lightbox.js" defer></script>
 </body>
 </html>

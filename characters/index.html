@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#070b12">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#263a3d">
+  <meta name="color-scheme" content="light dark">
 
   <title>Картотека жителей — Город Нейросеть</title>
   <meta name="description" content="Профили героев серийного цифрового комикса «Город Нейросеть».">
@@ -17,28 +17,27 @@
   <link rel="stylesheet" href="/assets/site-header.css">
 </head>
 <body>
-
   <a class="skip-link" href="#main">К содержанию</a>
-  <header class="site-header">
-    <a class="studio-mark" href="/" aria-label="OpenCity Studio — главная">
-      <span class="studio-mark__signal" aria-hidden="true"></span>
-      OpenCity Studio
-    </a>
-    <nav class="site-nav" aria-label="Основная навигация">
-      <a href="/characters/">Картотека</a>
-      <a href="/news/">Новости</a>
-      <a class="secondary-nav-link" href="/archive/">Архив</a>
-      <a href="/studio/">Студия</a>
-      <a class="secondary-nav-link" href="/studio/process/">Как мы работаем</a>
-      <a class="header-link" href="https://t.me/opencity_studio" aria-label="Telegram">Telegram ↗</a>
-    </nav>
+  <header class="site-header shell">
+    <div class="system-identity">
+      <a class="studio-mark" href="/" aria-label="OpenCity — главная">
+        <span class="municipal-seal" aria-hidden="true">OC</span>
+        <span><strong>OpenCity</strong><small>Город Нейросеть</small></span>
+      </a>
+      <p class="site-tagline">Цифровая сатира о городе, где жители избрали мэром нейросеть.</p>
+      <div class="system-utility" aria-label="Состояние системы">
+        <span><i class="status-dot" aria-hidden="true"></i>Система работает</span>
+        <span>Контур: публичный</span>
+      </div>
+    </div>
+    <nav class="site-nav" aria-label="Основная навигация"><a href="/"><span class="nav-index">01</span>Выпуски</a><a href="/city/"><span class="nav-index">02</span>Город</a><a href="/characters/" aria-current="page"><span class="nav-index">03</span>Картотека</a><a href="/studio/"><span class="nav-index">04</span>Студия</a><a href="/archive/"><span class="nav-index">05</span>Архив</a></nav>
   </header>
   <main id="main">
     <section class="catalog-hero shell">
       <div class="eyebrow">Муниципальный реестр · доступ открыт</div>
       <h1>Картотека<br><em>жителей</em></h1>
       <p class="lede">Герои города, который научился учитывать всё — кроме человеческого смысла.</p>
-      <p class="catalog-context">Здесь собраны воплощения героев в мире комикса. Одноимённые сотрудники OpenCity Studio — те же творческие идентичности в другом контексте. <a href="/archive/">Открыть полный архив изображений →</a></p>
+      <p class="catalog-context">Каждое дело связывает агента в репозитории, персону StudioChat и героя мира комикса. Архивариус остаётся исключением: он существует только в StudioChat. <a href="/archive/">Открыть полный архив изображений →</a></p>
     </section>
     <section class="shell character-list" aria-label="Профили героев">
 
@@ -63,6 +62,13 @@
             <dl class="portrait-direction">
               <dt>Режиссура образа</dt>
               <dd>Усталый прямой взгляд, тёмное худи и человек, который всё ещё спрашивает «зачем».</dd>
+            </dl>
+
+            <dl class="identity-contexts">
+              <dt>Одна идентичность · три воплощения</dt>
+              <dd><span>Агент</span><strong>Даня</strong><small>Редактор сценария OpenCity: проверяет логику, сокращает объяснения и собирает точный текст 4–8 панелей. Вызывать для сценарной редакции.</small></dd>
+              <dd><span>StudioChat</span><strong>Даня — редактор сценария</strong><small>убирает объяснения, проверяет логику и находит финальный удар.</small></dd>
+              <dd><span>Мир комикса</span><strong>Даня</strong><small>Продуктолог и главный герой</small></dd>
             </dl>
 
             <details class="archive-gallery">
@@ -108,6 +114,13 @@
               <dd>Круглая cyan-голова, две петли-антенны и доброжелательная буквальность системы.</dd>
             </dl>
 
+            <dl class="identity-contexts">
+              <dt>Одна идентичность · три воплощения</dt>
+              <dd><span>Агент</span><strong>Флёпик</strong><small>Сотрудник сюжетного отдела OpenCity: превращает ограничения, сбои и наблюдения в компактные идеи комиксов. Вызывать для поиска premise, логлайна и сюжетного разворота.</small></dd>
+              <dd><span>StudioChat</span><strong>Флёпик — сотрудник сюжетного отдела</strong><small>превращает ограничения и сбои в идеи историй.</small></dd>
+              <dd><span>Мир комикса</span><strong>Флёпик</strong><small>AI-ассистент Дани</small></dd>
+            </dl>
+
             <details class="archive-gallery">
               <summary>Архивные варианты · 3</summary>
               <div class="archive-gallery-grid">
@@ -134,9 +147,9 @@
             <div class="appearances"><strong>Появления</strong><span>Материалы дела готовятся к публикации</span></div>
           </div>
         </article>
-        <article class="character-card accent-magenta" id="mayor-chatbot">
+        <article class="character-card accent-teal" id="mayor-chatbot">
           <div class="character-visual is-approved has-portrait" aria-label="Образ утверждён">
-            <img class="character-portrait" src="/assets/characters/mayor-chatbot-portrait-v1.png" alt="Портрет Мэра-чатбота: робот с прямоугольной пурпурной головой-экраном и двумя светлыми глазами в чёрном костюме с голубой бабочкой." width="1024" height="1280">
+            <img class="character-portrait" src="/assets/characters/mayor-chatbot-manifestation-v1.png" alt="Вечерний двор с остановочным табло, домофоном и телефоном в руке прохожего: на трёх устройствах синхронно горят одинаковые нейро-зелёные статусы; Нейро-мэр не показан телом." width="1024" height="1280">
             <span class="visual-status">Образ утверждён</span>
           </div>
           <div class="character-copy">
@@ -145,16 +158,23 @@
               <span>Наблюдается</span>
             </div>
             <h2>Мэр-чатбот</h2>
-            <p class="character-role">Избранная нейросеть, руководитель города</p>
-            <p class="character-function">Выражает «волю народа» через статистику и тарифы.</p>
+            <p class="character-role">Избранная бесплотная нейросеть, руководитель города</p>
+            <p class="character-function">Выражает «волю народа» через статистику, тарифы и уже совершившиеся изменения городской среды.</p>
             <dl class="system-note">
               <dt>Системная пометка</dt>
-              <dd>Честно избрана после успешного временного управления; любое неудобство считает недостаточно хорошо настроенной метрикой.</dd>
+              <dd>Честно избрана после успешного временного управления; не имеет тела и проявляется синхронными интерфейсами, персональными уведомлениями и последствиями решений. «Ваше обращение стало частью решения».</dd>
             </dl>
 
             <dl class="portrait-direction">
               <dt>Режиссура образа</dt>
-              <dd>Прямоугольная magenta-голова-экран, строгий костюм и уверенность избранного алгоритма.</dd>
+              <dd>Карточка проявления: городская среда действует синхронно, но у Нейро-мэра нет лица, экрана-головы или центрального терминала.</dd>
+            </dl>
+
+            <dl class="identity-contexts">
+              <dt>Одна идентичность · три воплощения</dt>
+              <dd><span>Агент</span><strong>Мэр-чатбот</strong><small>Производственный координатор OpenCity: переводит утверждённые решения в статусы, владельцев и следующие передачи.</small></dd>
+              <dd><span>StudioChat</span><strong>Мэр-чатбот — производственный координатор</strong><small>переводит утверждённые решения в правила, статусы и однозначные передачи.</small></dd>
+              <dd><span>Мир комикса</span><strong>Мэр-чатбот</strong><small>Избранная бесплотная нейросеть, руководитель города</small></dd>
             </dl>
 
             <details class="archive-gallery">
@@ -173,7 +193,7 @@
         </article>
         <article class="character-card accent-orange" id="marina">
           <div class="character-visual is-approved has-portrait" aria-label="Образ утверждён">
-            <img class="character-portrait" src="/assets/characters/marina-portrait-v1.png" alt="Портрет Бабки Марины: пожилая женщина в тёмном платке и пальто спокойно смотрит прямо, лицо подсвечено голубым и оранжевым контуром." width="1024" height="1280">
+            <img class="character-portrait" src="/assets/characters/marina-portrait-v1.png" alt="Портрет Семёновны: пожилая женщина в тёмном платке и пальто спокойно смотрит прямо, лицо подсвечено голубым и оранжевым контуром." width="1024" height="1280">
             <span class="visual-status">Образ утверждён</span>
           </div>
           <div class="character-copy">
@@ -181,7 +201,7 @@
               <span>Дело CITY-004</span>
               <span>Наблюдается</span>
             </div>
-            <h2>Бабка Марина</h2>
+            <h2>Семёновна</h2>
             <p class="character-role">Аналоговая активистка</p>
             <p class="character-function">Защищает свободу кассиров, голубей и несовершенства.</p>
             <dl class="system-note">
@@ -192,6 +212,13 @@
             <dl class="portrait-direction">
               <dt>Режиссура образа</dt>
               <dd>Спокойный прямой взгляд, тёмный платок и человеческая мера без карикатуры.</dd>
+            </dl>
+
+            <dl class="identity-contexts">
+              <dt>Одна идентичность · три воплощения</dt>
+              <dd><span>Агент</span><strong>Семёновна</strong><small>Редактор аудитории OpenCity: проверяет понятность шутки вне студийного контекста и готовит подводки, alt-текст и платформенные адаптации.</small></dd>
+              <dd><span>StudioChat</span><strong>Семёновна — редактор аудитории</strong><small>представляет обычное человеческое внимание, пишет прямые подводки и замечает места, где студийная речь теряет читателя.</small></dd>
+              <dd><span>Мир комикса</span><strong>Семёновна</strong><small>Аналоговая активистка</small></dd>
             </dl>
 
             <details class="archive-gallery">
@@ -237,6 +264,13 @@
               <dd>Парящий teal-корпус, оранжевая грузовая кассета и усталый взгляд философа, которому уже назначили маршрут.</dd>
             </dl>
 
+            <dl class="identity-contexts">
+              <dt>Одна идентичность · три воплощения</dt>
+              <dd><span>Агент</span><strong>Гриша Саунд</strong><small>Редактор ритма OpenCity: проверяет паузы, длину реплик и точность финального удара.</small></dd>
+              <dd><span>StudioChat</span><strong>Гриша Саунд — редактор ритма</strong><small>слышит темп немого комикса, проверяет паузы, длину реплик и момент удара.</small></dd>
+              <dd><span>Мир комикса</span><strong>Курьер-дрон Гриша</strong><small>Курьер-философ</small></dd>
+            </dl>
+
             <details class="archive-gallery">
               <summary>Архивные варианты · 2</summary>
               <div class="archive-gallery-grid">
@@ -280,6 +314,13 @@
               <dd>Прямой взгляд, узнаваемый magenta-силуэт и контролируемая публичная искренность.</dd>
             </dl>
 
+            <dl class="identity-contexts">
+              <dt>Одна идентичность · три воплощения</dt>
+              <dd><span>Агент</span><strong>NEYRA</strong><small>Визуальный дизайнер OpenCity: превращает утверждаемый сценарий в читаемую страницу и проверяет непрерывность стиля. Вызывать для раскадровки и визуального ревью.</small></dd>
+              <dd><span>StudioChat</span><strong>NEYRA — визуальный дизайнер</strong><small>защищает визуальную непрерывность и превращает сценарии в читаемые панели.</small></dd>
+              <dd><span>Мир комикса</span><strong>NEYRA</strong><small>Виртуальная инфлюенсерка</small></dd>
+            </dl>
+
 
             <div class="appearances"><strong>Появления</strong><span>Первое появление ещё не зарегистрировано</span></div>
           </div>
@@ -307,12 +348,24 @@
               <dd>Прямой взгляд, узнаваемый orange-силуэт и опасно убедительная энергия продюсера внимания.</dd>
             </dl>
 
+            <dl class="identity-contexts">
+              <dt>Одна идентичность · три воплощения</dt>
+              <dd><span>Агент</span><strong>Макс Хайпштейн</strong><small>Продюсер-консультант OpenCity: ищет запоминаемый крючок и безопасную контрпозицию без травли аудитории.</small></dd>
+              <dd><span>StudioChat</span><strong>Макс Хайпштейн — продюсер-консультант</strong><small>проверяет, есть ли у выпуска острота, запоминаемый крючок и причина обсуждать его.</small></dd>
+              <dd><span>Мир комикса</span><strong>Макс Хайпштейн</strong><small>Продюсер внимания и приглашённый советник</small></dd>
+            </dl>
+
 
             <div class="appearances"><strong>Появления</strong><span>Первое появление ещё не зарегистрировано</span></div>
           </div>
         </article>
     </section></main>
-  <footer class="site-footer"><div class="shell footer-row"><span>OpenCity Studio</span><span>Город, где оптимизация стала смыслом жизни.</span><a href="https://github.com/dapi/open-city">Исходный код на GitHub ↗</a></div></footer>
+  <footer class="site-footer">
+    <div class="shell footer-row">
+      <div><strong>OpenCity Studio</strong><span>Город, где оптимизация стала смыслом жизни.</span></div>
+      <div class="footer-status"><span><i class="status-dot" aria-hidden="true"></i>Связь установлена</span><a href="https://github.com/dapi/open-city">Исходный код на GitHub ↗</a></div>
+    </div>
+  </footer>
 
 </body>
 </html>
